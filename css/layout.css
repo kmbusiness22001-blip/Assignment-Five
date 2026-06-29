@@ -1,0 +1,558 @@
+
+
+@media (max-width: 767px) {
+    * {
+        box-sizing: border-box;
+        
+    }
+
+    
+    #side-menu,
+    .side-content {
+        display: none !important;
+    } 
+
+    .left-column,
+    .table,
+    .cards,
+    .vs,
+    .total,
+    .overview {
+        min-width: 0;
+    }
+
+    body {
+        overflow-y: auto !important;
+    }
+
+.transactions{
+    height:auto !important;
+}
+    /* ===== SIDEBAR ===== */
+    #side-menu {
+        display: none !important;
+        margin: 0 !important;
+    }
+
+    /* ===== DASHBOARD ===== */
+    #dash {
+        padding-right: 0 !important;
+        padding-left: 0 !important;
+    }
+
+    .container {
+        grid-template-columns: 1fr !important;
+        grid-auto-rows: auto !important;
+        grid-template-areas:
+            "nav-bar"
+            "balance"
+            "income"
+            "expenses"
+            "left-column"
+            "table"
+            "cards"
+            "monthly"
+            "vs"
+            "overview"
+            "total" ;
+            gap: 12px !important;
+    }
+
+    /* ===== NAV BAR ===== */
+    .nav-bar {
+        padding: 0 !important;
+    }
+
+    .nav-content {
+        flex-direction: column;
+        gap: 15px;
+        padding: 16px !important;
+        border-radius: 10px;
+    }
+
+    .right-content {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .right-content img {
+        width: 40px !important;
+        height: 40px !important;
+        padding: 8px !important;
+    }
+
+    .right span {
+        font-size: 24px !important;
+        line-height: 28px !important;
+    }
+
+    .right p {
+        font-size: 12px !important;
+    }
+
+    .online {
+        padding: 4px 8px !important;
+    }
+
+    .left-content {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .left-icons {
+        gap: 8px;
+    }
+
+    .left-icons img {
+        width: 35px !important;
+        height: 35px !important;
+        padding: 6px !important;
+    }
+
+    .nav-avatar {
+        padding: 6px 12px !important;
+        gap: 8px !important;
+    }
+
+    .nav-avatar img {
+        width: 35px !important;
+        height: 35px !important;
+    }
+
+    .avatar-info p {
+        font-size: 12px !important;
+    }
+
+    .avatar-info span {
+        font-size: 10px !important;
+    }
+
+    /* ===== CARDS ===== */
+    .income, .balance, .expenses {
+        padding: 16px !important;
+        border-radius: 10px;
+        gap: 8px;
+    }
+
+    .income span,
+    .balance span,
+    .expenses span {
+        font-size: 12px !important;
+    }
+
+    .income .large,
+    .balance .large,
+    .expenses .large {
+        font-size: 24px !important;
+        line-height: 28px !important;
+    }
+
+    /* ===== TABLE ===== */
+    .table {
+        padding: 12px !important;
+        border-radius: 10px;
+        overflow-x: auto;
+    }
+
+    .table-content table {
+        font-size: 12px !important;
+    }
+
+    .table-content table td {
+        padding: 12px 8px !important;
+    }
+
+    .table-content table th {
+        padding: 12px 8px !important;
+        font-size: 11px !important;
+    }
+
+    .table tbody .img-flex {
+        gap: 8px;
+    }
+
+    .table tbody .img-flex img {
+        width: 30px !important;
+        height: 30px !important;
+    }
+
+    /* ===== TRANSACTIONS ===== */
+    .recent-transactions {
+        padding: 16px !important;
+        border-radius: 10px;
+    }
+
+    .recent-transactions .title h2 {
+        font-size: 16px !important;
+    }
+
+    .border-one, .border-two {
+        padding: 10px !important;
+        gap: 8px;
+    }
+
+    .border-one img, .border-two img {
+        width: 28px !important;
+        height: 28px !important;
+        padding: 4px !important;
+    }
+
+    /* ===== MONTHLY ===== */
+    .monthly {
+        padding: 16px !important;
+        border-radius: 10px;
+
+    }
+
+    .monthly .title h2 {
+        font-size: 16px !important;
+    }
+
+    .monthly .header h3 {
+        font-size: 22px !important;
+    }
+
+    .upper-border .upper-content,
+    .down-border .upper-content {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .upper-border .upper-content .upper-one,
+    .upper-border .upper-content .upper-two,
+    .down-border .upper-content .upper-one,
+    .down-border .upper-content .upper-two {
+        width: 100% !important;
+    }
+
+    /* ===== CARDS  ===== */
+    .cards {
+        padding: 16px !important;
+        border-radius: 10px;
+    }
+
+    .cards .title {
+        margin-bottom: 15px;
+    }
+
+    .blue-card {
+        padding: 12px !important;
+        border-radius: 8px;
+    }
+
+    .red-parent {
+        padding: 12px !important;
+        border-radius: 8px;
+    }
+
+    /* ===== VS CHART ===== */
+    .vs {
+        padding: 16px !important;
+        border-radius: 10px;
+    }
+
+    .vs-content {
+        gap: 12px;
+        margin: 30px 0;
+    }
+
+    .week {
+        gap: 8px;
+    }
+
+    /* ===== TOTAL ===== */
+    .total {
+        padding: 16px !important;
+        border-radius: 10px;
+    }
+
+    .total-content .total-info {
+        padding: 12px !important;
+        border-radius: 8px;
+    }
+
+    .total-content .total-info .total-img img {
+        width: 35px !important;
+        height: 35px !important;
+        padding: 4px !important;
+    }
+
+    /* ===== CARDS ===== */
+    .flip-card-container {
+        height: 200px;
+        margin: 15px 0;
+    }
+
+    .front-card,
+    .front-card-two,
+    .front-card-three,
+    .back-card {
+        padding: 20px !important;
+    }
+
+    .front-card-mid p {
+        font-size: 16px !important;
+    }
+
+    .font-card-bottom-left p,
+    .font-card-bottom-right p {
+        font-size: 12px !important;
+    }
+
+    .back-border-header {
+        height: 30px;
+    }
+
+    .back-border {
+        height: 30px;
+    }
+    .hide {
+        display: none;
+    }   
+    
+}
+
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    body {
+        margin: 15px;
+    }
+
+    /* ===== SIDEBAR ===== */
+    #side-menu {
+        position: relative;
+        margin-right: 0;
+        
+    }
+
+    .side-content {
+        width: 90px !important; 
+        padding: 16px 10px !important;
+        height: auto;
+        height: 100vh;
+    }
+
+    .side-header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .side-header img {
+        width: 48px !important;
+        height: 48px !important;
+    }
+
+    .right span {
+        font-size: 12px !important;
+        line-height: 14px !important;
+        text-align: center;
+        display: none; 
+    }
+
+    .right p {
+        display: none; 
+    }
+
+    .side-info {
+        padding: 0 !important;
+    }
+
+    .side-info span {
+        display: none; 
+    }
+
+    .side-info ul {
+        gap: 15px;
+    }
+
+    .side-info li a {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 10px !important;
+        gap: 5px;
+        font-size: 0;
+    }
+
+    .side-info li a img {
+        width: 24px !important;
+        height: 24px !important;
+        font-size: 12px;
+    }
+
+    .side-bottom {
+        padding-top: 20px;
+    }
+
+    .side-bottom ul {
+        gap: 20px;
+    }
+
+    .side-bottom li a {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 8px !important;
+        gap: 5px;
+        font-size: 0;
+    }
+
+    .side-bottom li a img {
+        width: 40px !important;
+        padding: 8px !important;
+    }
+
+    .blue {
+        padding: 8px !important;
+        margin-top: 15px;
+    }
+
+    /* ===== DASHBOARD ===== */
+    #dash {
+        padding-right: 110px !important;
+        padding-left: 0;
+    }
+
+    .container {
+        grid-template-columns: repeat(2, 1fr) !important;
+        grid-template-areas:
+            "nav-bar nav-bar"
+            "balance income"
+            "expenses expenses"
+            "left-column left-column"
+            "table table"
+            "cards cards"
+            "vs vs"
+            "total overview"
+            "total overview" !important;
+            gap: 15px !important;
+    }
+
+    /* ===== NAV BAR ===== */
+    .nav-content {
+        flex-direction: row;
+        gap: 12px;
+        padding: 16px !important;
+    }
+    
+    .right-content img {
+        width: 45px !important;
+        height: 45px !important;
+    }
+
+    .right span {
+        font-size: 28px !important;
+    }
+
+    .left-icons img {
+        width: 35px !important;
+        height: 35px !important;
+    }
+
+    /* ===== CARDS ===== */
+    .income, .balance, .expenses {
+        padding: 20px !important;
+    }
+
+    .income .large,
+    .balance .large,
+    .expenses .large {
+        font-size: 28px !important;
+    }
+
+    /* ===== TABLE ===== */
+    .table {
+        padding: 16px !important;
+        overflow-x: auto;
+    }
+
+    .table-content table {
+        font-size: 13px !important;
+    }
+
+    /* ===== CARDS  ===== */
+    .flip-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .flip-card-container {
+        height: 200px;
+    }
+
+    .front-card,
+    .front-card-two,
+    .front-card-three,
+    .back-card {
+        padding: 20px !important;
+    }
+    .flip-container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .left-column {
+        
+        flex-direction: column;
+        display: flex;
+
+    }
+    .hide {
+        display: none;
+    }
+}
+
+
+@media (min-width: 1024px) {
+    /* ===== SIDEBAR ===== */
+    #side-menu {
+        position: relative;
+        margin-right: 30px;
+    }
+
+    .side-content {
+        width: 255px;
+        padding: 24px;
+        position: fixed;
+        top: 0;
+        right: 0;
+    }
+
+    .side-header {
+        display: flex;
+        align-items: center;
+    }
+
+    .right span {
+        font-size: 36px !important;
+    }
+
+    .right p {
+        font-size: 14px !important;
+        display: block !important;
+    }
+
+    .side-info span {
+        display: block !important;
+    }
+
+    .side-info li a {
+        font-size: 16px !important;
+    }
+
+    /* ===== DASHBOARD ===== */
+    #dash {
+        padding-right: 255px !important;
+    }
+
+    .container {
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 20px !important;
+    }
+
+    body {
+        margin: 20px;
+    }
+}
+
